@@ -6,7 +6,7 @@ package com.mycompany.main;
 
 /**
  *
- * @author necia
+ * @author 26050930 Segogela Selome Necia
  */
 import java.util.Scanner;
 import java.util.InputMismatchException;
