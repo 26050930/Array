@@ -6,4 +6,5 @@ Files
 **Report.java- displays reports
 
 **How to run
-open the link 
+open the link https://github.com/26050930/Array.git
+
